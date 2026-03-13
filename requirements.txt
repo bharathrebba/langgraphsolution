@@ -1,0 +1,23 @@
+# CultPass Support Ticket Agent — Requirements
+# Python 3.11+
+
+# LLM / LangChain
+openai>=1.30.0
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-openai>=0.1.8
+langgraph>=0.2.0
+
+# Vector store — built-in ONNX embeddings, no PyTorch needed
+chromadb[default]>=0.5.0
+
+# Utilities
+python-dotenv>=1.0.0
+typing-extensions>=4.9.0
+
+# Testing
+pytest>=7.4.0
+
+# Notebooks
+jupyter>=1.0.0
+ipykernel>=6.0.0
